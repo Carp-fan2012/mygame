@@ -4,4 +4,4 @@ carpfanがこれから作るゲームです
 
 
   
-#huyu_って、tetrioがうまいんだって！
+# huyu_って、tetrioがうまいんだって！

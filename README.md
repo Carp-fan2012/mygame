@@ -1,2 +1,7 @@
 # mygame
-carpfanがこれから作るゲームです
+carpfanがこれから作るゲームです  
+
+
+
+  
+#huyu_って、tetrioがうまいんだって！

@@ -1,1 +1,2 @@
 # mygame
+carpfanがこれから作るゲームです
